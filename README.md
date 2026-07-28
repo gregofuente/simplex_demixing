@@ -19,6 +19,6 @@ The repository contains the following directories:
 - Tutorial: the notebook `tutorial.ipynb` in this directory reviews the post-processing steps required to infer the mixing fractions of topics in the data.
 
 ### References 
-<a id="ref-1">[1]</a> G. de la Fuente and J. Thaler, *Simplex Demixing: Disentangling Multiple Light-Flavor Jets at Colliders*
+<a id="ref-1">[1]</a> G. de la Fuente and J. Thaler, *Simplex Demixing: Disentangling Multiple Light-Flavor Jets at Colliders*, to appear.
 
 
